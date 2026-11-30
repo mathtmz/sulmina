@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sulmina-operacoes",
+  "version": "1.0.0",
+  "description": "Conhecimento e fluxos de trabalho para o site SULMINA, a loja Nuvemshop, produtos, integrações, FTP/FTPS, GitHub e Google Drive.",
+  "author": {
+    "name": "SULMINA"
+  },
+  "repository": "https://github.com/mathtmz/sulmina",
+  "keywords": [
+    "SULMINA",
+    "Nuvemshop",
+    "produtos",
+    "FTP",
+    "e-commerce"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SULMINA Operações",
+        "shortDescription": "Site, produtos e integrações",
+        "longDescription": "Ajuda a trabalhar no site SULMINA e na Nuvemshop com contexto do tema, catálogo, cadastro de produtos, produtores, FTP/FTPS, GitHub, Drive, analytics e decisões de experiência da loja. Consulta as fontes atuais antes de tratar informação mutável como vigente.",
+        "developerName": "SULMINA",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "defaultPrompt": "Ajude-me com uma tarefa da SULMINA. Consulte o contexto e as fontes corretas, preserve o estado existente e diferencie o que foi verificado do que ainda precisa ser confirmado."
+      }
+    }
+  }
+}
